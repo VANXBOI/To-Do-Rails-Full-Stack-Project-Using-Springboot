@@ -1,5 +1,7 @@
 # T-Rails — Todo Management Application
 
+> **Disclaimer:** This project was completed as part of an Amazon training course. The starter code was provided by the course, with my own implementations of TODOs 1-24.
+
 A full-stack web application for managing tasks with priorities, due dates, and secure user authentication. Built using Spring Boot, Spring Security, MySQL, and Thymeleaf.
 
 ---
